@@ -1,6 +1,6 @@
 
 *{
-  background-image: radial-gradient(rgb(255, 255, 255),rgb(246, 234, 59));
+  background-color:white;
   /*color: rgb(0, 0, 0);*/
   font-family: 'Courier New', Courier, monospace;
   font-size: 20px;
@@ -8,10 +8,11 @@
 }
 .btn.btn-primary{
   font-style:bold;
-  color: rgb(0, 0, 0);
+  color: black;
 }
 .input-group .form-control {
   border: 2px solid #000;
+  border-radius:20%;
   background-color: rgb(255, 255, 255);
 }
 
